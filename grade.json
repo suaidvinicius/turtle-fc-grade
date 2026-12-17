@@ -122,7 +122,9 @@
    "visitante": "Al Ittihad",
    "data": "2026-12-17",
    "inicio": "11:45",
-   "fim": "13:45"
+   "fim": "13:45",
+   "busca_mandante": "Al-Riyadh",
+   "busca_visitante": "Al-Ittihad"
   },
   {
    "canal": 12,
@@ -132,7 +134,9 @@
    "visitante": "Abha",
    "data": "2026-12-17",
    "inicio": "14:30",
-   "fim": "16:30"
+   "fim": "16:30",
+   "busca_mandante": "Al-Hilal",
+   "busca_visitante": "Abha"
   },
   {
    "canal": 9,
@@ -142,7 +146,9 @@
    "visitante": "Sporting Gijón",
    "data": "2026-12-17",
    "inicio": "15:00",
-   "fim": "17:00"
+   "fim": "17:00",
+   "busca_mandante": "Cadiz",
+   "busca_visitante": "Sporting Gijon"
   },
   {
    "canal": 9,
@@ -152,7 +158,9 @@
    "visitante": "Tenerife",
    "data": "2026-12-17",
    "inicio": "15:00",
-   "fim": "17:00"
+   "fim": "17:00",
+   "busca_mandante": "FC Andorra",
+   "busca_visitante": "Tenerife"
   },
   {
    "canal": 4,
@@ -162,7 +170,9 @@
    "visitante": "Real Madrid",
    "data": "2026-12-17",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Real Avila",
+   "busca_visitante": "Real Madrid"
   },
   {
    "canal": 9,
@@ -172,7 +182,9 @@
    "visitante": "Athletic Bilbao",
    "data": "2026-12-17",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Granada",
+   "busca_visitante": "Athletic Bilbao"
   },
   {
    "canal": 9,
@@ -182,7 +194,9 @@
    "visitante": "Everton",
    "data": "2026-12-17",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Fleetwood Town",
+   "busca_visitante": "Everton"
   },
   {
    "canal": 9,
@@ -192,7 +206,9 @@
    "visitante": "Lazio",
    "data": "2026-12-18",
    "inicio": "14:30",
-   "fim": "16:30"
+   "fim": "16:30",
+   "busca_mandante": "Frosinone",
+   "busca_visitante": "Lazio"
   },
   {
    "canal": 13,
@@ -202,7 +218,9 @@
    "visitante": "Cremonese",
    "data": "2026-12-18",
    "inicio": "16:30",
-   "fim": "18:30"
+   "fim": "18:30",
+   "busca_mandante": "Hellas Verona",
+   "busca_visitante": "Cremonese"
   },
   {
    "canal": 9,
@@ -212,7 +230,9 @@
    "visitante": "Inter de Milão",
    "data": "2026-12-18",
    "inicio": "16:45",
-   "fim": "18:45"
+   "fim": "18:45",
+   "busca_mandante": "Lecce",
+   "busca_visitante": "Inter Milan"
   },
   {
    "canal": 9,
@@ -222,7 +242,9 @@
    "visitante": "Newcastle",
    "data": "2026-12-19",
    "inicio": "09:30",
-   "fim": "11:30"
+   "fim": "11:30",
+   "busca_mandante": "Brentford",
+   "busca_visitante": "Newcastle United"
   },
   {
    "canal": 10,
@@ -232,7 +254,9 @@
    "visitante": "Racing Santander",
    "data": "2026-12-19",
    "inicio": "10:00",
-   "fim": "12:00"
+   "fim": "12:00",
+   "busca_mandante": "Sevilla",
+   "busca_visitante": "Racing Santander"
   },
   {
    "canal": 9,
@@ -242,7 +266,9 @@
    "visitante": "Parma",
    "data": "2026-12-19",
    "inicio": "11:00",
-   "fim": "13:00"
+   "fim": "13:00",
+   "busca_mandante": "Sassuolo",
+   "busca_visitante": "Parma"
   },
   {
    "canal": 13,
@@ -252,7 +278,9 @@
    "visitante": "Eintracht Frankfurt",
    "data": "2026-12-19",
    "inicio": "11:30",
-   "fim": "13:30"
+   "fim": "13:30",
+   "busca_mandante": "Bayer Leverkusen",
+   "busca_visitante": "Eintracht Frankfurt"
   },
   {
    "canal": 9,
@@ -262,7 +290,9 @@
    "visitante": "Coventry City",
    "data": "2026-12-19",
    "inicio": "12:00",
-   "fim": "14:00"
+   "fim": "14:00",
+   "busca_mandante": "Bournemouth",
+   "busca_visitante": "Coventry City"
   },
   {
    "canal": 9,
@@ -272,7 +302,9 @@
    "visitante": "Fulham",
    "data": "2026-12-19",
    "inicio": "12:00",
-   "fim": "14:00"
+   "fim": "14:00",
+   "busca_mandante": "Leeds United",
+   "busca_visitante": "Fulham"
   },
   {
    "canal": 9,
@@ -282,7 +314,9 @@
    "visitante": "Hull City",
    "data": "2026-12-19",
    "inicio": "12:00",
-   "fim": "14:00"
+   "fim": "14:00",
+   "busca_mandante": "Manchester City",
+   "busca_visitante": "Hull City"
   },
   {
    "canal": 10,
@@ -292,7 +326,9 @@
    "visitante": "Espanyol",
    "data": "2026-12-19",
    "inicio": "12:15",
-   "fim": "14:15"
+   "fim": "14:15",
+   "busca_mandante": "Valencia",
+   "busca_visitante": "Espanyol"
   },
   {
    "canal": 9,
@@ -302,7 +338,9 @@
    "visitante": "Como",
    "data": "2026-12-19",
    "inicio": "14:00",
-   "fim": "16:00"
+   "fim": "16:00",
+   "busca_mandante": "AC Milan",
+   "busca_visitante": "Como"
   },
   {
    "canal": 9,
@@ -312,7 +350,9 @@
    "visitante": "Tottenham",
    "data": "2026-12-19",
    "inicio": "14:30",
-   "fim": "16:30"
+   "fim": "16:30",
+   "busca_mandante": "Liverpool",
+   "busca_visitante": "Tottenham Hotspur"
   },
   {
    "canal": 13,
@@ -322,7 +362,9 @@
    "visitante": "Villarreal",
    "data": "2026-12-19",
    "inicio": "14:30",
-   "fim": "16:30"
+   "fim": "16:30",
+   "busca_mandante": "Osasuna",
+   "busca_visitante": "Villarreal"
   },
   {
    "canal": 10,
@@ -332,7 +374,9 @@
    "visitante": "Real Sociedad",
    "data": "2026-12-19",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Barcelona",
+   "busca_visitante": "Real Sociedad"
   },
   {
    "canal": 9,
@@ -342,7 +386,9 @@
    "visitante": "Bologna",
    "data": "2026-12-20",
    "inicio": "08:30",
-   "fim": "10:30"
+   "fim": "10:30",
+   "busca_mandante": "Fiorentina",
+   "busca_visitante": "Bologna"
   },
   {
    "canal": 10,
@@ -352,7 +398,9 @@
    "visitante": "Málaga",
    "data": "2026-12-20",
    "inicio": "10:00",
-   "fim": "12:00"
+   "fim": "12:00",
+   "busca_mandante": "Rayo Vallecano",
+   "busca_visitante": "Malaga"
   },
   {
    "canal": 9,
@@ -362,7 +410,9 @@
    "visitante": "Ipswich Town",
    "data": "2026-12-20",
    "inicio": "11:00",
-   "fim": "13:00"
+   "fim": "13:00",
+   "busca_mandante": "Brighton and Hove Albion",
+   "busca_visitante": "Ipswich Town"
   },
   {
    "canal": 9,
@@ -372,7 +422,9 @@
    "visitante": "Everton",
    "data": "2026-12-20",
    "inicio": "11:00",
-   "fim": "13:00"
+   "fim": "13:00",
+   "busca_mandante": "Nottingham Forest",
+   "busca_visitante": "Everton"
   },
   {
    "canal": 9,
@@ -382,7 +434,9 @@
    "visitante": "Crystal Palace",
    "data": "2026-12-20",
    "inicio": "11:00",
-   "fim": "13:00"
+   "fim": "13:00",
+   "busca_mandante": "Sunderland",
+   "busca_visitante": "Crystal Palace"
   },
   {
    "canal": 13,
@@ -392,7 +446,9 @@
    "visitante": "Stuttgart",
    "data": "2026-12-20",
    "inicio": "11:30",
-   "fim": "13:30"
+   "fim": "13:30",
+   "busca_mandante": "SC Freiburg",
+   "busca_visitante": "VfB Stuttgart"
   },
   {
    "canal": 10,
@@ -402,7 +458,9 @@
    "visitante": "Atlético de Madrid",
    "data": "2026-12-20",
    "inicio": "12:15",
-   "fim": "14:15"
+   "fim": "14:15",
+   "busca_mandante": "Celta Vigo",
+   "busca_visitante": "Atletico Madrid"
   },
   {
    "canal": 9,
@@ -412,7 +470,9 @@
    "visitante": "Manchester United",
    "data": "2026-12-20",
    "inicio": "13:30",
-   "fim": "15:30"
+   "fim": "15:30",
+   "busca_mandante": "Arsenal",
+   "busca_visitante": "Manchester United"
   },
   {
    "canal": 10,
@@ -422,7 +482,9 @@
    "visitante": "Elche",
    "data": "2026-12-20",
    "inicio": "14:30",
-   "fim": "16:30"
+   "fim": "16:30",
+   "busca_mandante": "Alaves",
+   "busca_visitante": "Elche"
   },
   {
    "canal": 10,
@@ -432,7 +494,9 @@
    "visitante": "Levante",
    "data": "2026-12-20",
    "inicio": "14:30",
-   "fim": "16:30"
+   "fim": "16:30",
+   "busca_mandante": "Getafe",
+   "busca_visitante": "Levante"
   },
   {
    "canal": 9,
@@ -442,7 +506,9 @@
    "visitante": "Napoli",
    "data": "2026-12-20",
    "inicio": "16:45",
-   "fim": "18:45"
+   "fim": "18:45",
+   "busca_mandante": "Atalanta",
+   "busca_visitante": "Napoli"
   },
   {
    "canal": 10,
@@ -452,7 +518,9 @@
    "visitante": "Real Madrid",
    "data": "2026-12-20",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Deportivo La Coruna",
+   "busca_visitante": "Real Madrid"
   },
   {
    "canal": 9,
@@ -462,7 +530,9 @@
    "visitante": "Aston Villa",
    "data": "2026-12-21",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Chelsea",
+   "busca_visitante": "Aston Villa"
   },
   {
    "canal": 10,
@@ -472,7 +542,9 @@
    "visitante": "Real Betis",
    "data": "2026-12-21",
    "inicio": "17:00",
-   "fim": "19:00"
+   "fim": "19:00",
+   "busca_mandante": "Athletic Bilbao",
+   "busca_visitante": "Real Betis"
   }
  ]
 }
