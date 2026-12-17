@@ -1,0 +1,36 @@
+{
+  "canais": [
+    { "num": 1, "nome": "Premiere",    "servico": "Globoplay",   "pacote": "com.globo.globotv",     "link": "" },
+    { "num": 2, "nome": "SporTV",      "servico": "Globoplay",   "pacote": "com.globo.globotv",     "link": "" },
+    { "num": 3, "nome": "Globo",       "servico": "Globoplay",   "pacote": "com.globo.globotv",     "link": "" },
+    { "num": 4, "nome": "ESPN",        "servico": "Disney+",     "pacote": "com.disney.disneyplus", "link": "" },
+    { "num": 5, "nome": "ESPN 2",      "servico": "Disney+",     "pacote": "com.disney.disneyplus", "link": "" },
+    { "num": 6, "nome": "Prime Video", "servico": "Prime Video", "pacote": "com.amazon.firebat",    "link": "" },
+    { "num": 7, "nome": "Paramount+",  "servico": "Prime Video", "pacote": "com.amazon.firebat",    "link": "" },
+    { "num": 8, "nome": "TNT Sports",  "servico": "HBO Max",     "pacote": "com.wbd.stream",        "link": "" },
+    { "num": 9, "nome": "Disney+ jogos", "servico": "Disney+",   "pacote": "com.disney.disneyplus", "link": "" }
+  ],
+  "jogos": [
+    { "canal": 9, "campeonato": "Copa do Rei", "fase": "16 avos de final", "mandante": "Cádiz", "visitante": "Sporting Gijón", "data": "2026-12-17", "inicio": "15:00", "fim": "17:00" },
+    { "canal": 9, "campeonato": "Copa do Rei", "fase": "16 avos de final", "mandante": "Andorra", "visitante": "Tenerife", "data": "2026-12-17", "inicio": "15:00", "fim": "17:00" },
+    { "canal": 4, "campeonato": "Copa do Rei", "fase": "16 avos de final", "mandante": "Real Ávila", "visitante": "Real Madrid", "data": "2026-12-17", "inicio": "17:00", "fim": "19:00" },
+    { "canal": 9, "campeonato": "Copa do Rei", "fase": "16 avos de final", "mandante": "Granada", "visitante": "Athletic Bilbao", "data": "2026-12-17", "inicio": "17:00", "fim": "19:00" },
+    { "canal": 9, "campeonato": "Copa da Liga Inglesa", "fase": "ESPN 4", "mandante": "Fleetwood Town", "visitante": "Everton", "data": "2026-12-17", "inicio": "17:00", "fim": "19:00" },
+
+    { "canal": 9, "campeonato": "Campeonato Italiano", "fase": "", "mandante": "Frosinone", "visitante": "Lazio", "data": "2026-12-18", "inicio": "14:30", "fim": "16:30" },
+    { "canal": 9, "campeonato": "Campeonato Italiano", "fase": "", "mandante": "Lecce", "visitante": "Inter de Milão", "data": "2026-12-18", "inicio": "16:45", "fim": "18:45" },
+    { "canal": 9, "campeonato": "Campeonato Italiano", "fase": "", "mandante": "Sassuolo", "visitante": "Parma", "data": "2026-12-19", "inicio": "11:00", "fim": "13:00" },
+    { "canal": 9, "campeonato": "Campeonato Italiano", "fase": "", "mandante": "Milan", "visitante": "Como", "data": "2026-12-19", "inicio": "14:00", "fim": "16:00" },
+
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Brentford", "visitante": "Newcastle", "data": "2026-12-19", "inicio": "09:30", "fim": "11:30" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Bournemouth", "visitante": "Coventry City", "data": "2026-12-19", "inicio": "12:00", "fim": "14:00" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Leeds United", "visitante": "Fulham", "data": "2026-12-19", "inicio": "12:00", "fim": "14:00" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Manchester City", "visitante": "Hull City", "data": "2026-12-19", "inicio": "12:00", "fim": "14:00" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Liverpool", "visitante": "Tottenham", "data": "2026-12-19", "inicio": "14:30", "fim": "16:30" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Brighton", "visitante": "Ipswich Town", "data": "2026-12-20", "inicio": "11:00", "fim": "13:00" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Nottingham Forest", "visitante": "Everton", "data": "2026-12-20", "inicio": "11:00", "fim": "13:00" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Sunderland", "visitante": "Crystal Palace", "data": "2026-12-20", "inicio": "11:00", "fim": "13:00" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Arsenal", "visitante": "Manchester United", "data": "2026-12-20", "inicio": "13:30", "fim": "15:30" },
+    { "canal": 9, "campeonato": "Premier League", "fase": "16ª rodada", "mandante": "Chelsea", "visitante": "Aston Villa", "data": "2026-12-21", "inicio": "17:00", "fim": "19:00" }
+  ]
+}
