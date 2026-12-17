@@ -12,14 +12,14 @@
    "nome": "SporTV",
    "servico": "Globoplay",
    "pacote": "com.globo.globotv",
-   "link": ""
+   "link": "https://globoplay.globo.com/sportv/ao-vivo/7339108/"
   },
   {
    "num": 3,
    "nome": "Globo",
    "servico": "Globoplay",
    "pacote": "com.globo.globotv",
-   "link": ""
+   "link": "https://globoplay.globo.com/agora-na-tv/"
   },
   {
    "num": 4,
