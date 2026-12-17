@@ -111,6 +111,13 @@
    "servico": "+SBT",
    "pacote": "",
    "link": ""
+  },
+  {
+   "num": 17,
+   "nome": "SporTV 2",
+   "servico": "Globoplay",
+   "pacote": "com.globo.globotv",
+   "link": "https://globoplay.globo.com/sportv-2/ao-vivo/7339117/"
   }
  ],
  "jogos": [
